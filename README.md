@@ -20,7 +20,7 @@ Downloads/                          Downloads/
 Requires Python 3.9+.
 
 ```bash
-git clone https://github.com/<you>/tidy-downloads
+git clone https://github.com/JcXplore/tidy-downloads
 cd tidy-downloads
 python tidy.py            # sort once
 python tidy.py --watch    # keep sorting new downloads
